@@ -39,9 +39,10 @@ transfer on a real UR5e arm.
 
 | | |
 |---|---|
-| **Hyundai Motor Group Innovation Centre SG** | Robotics Fleet Software Engineer Intern - 200+ AMR fleet management |
-| **Venti Technologies** | AV Simulation Engineer Intern |
-| **A\*STAR** | Robotics & AI Research Intern - end-to-end CNN navigation on Pioneer P3-DX hardware |
+| **Berkshire Grey** | Robot Learning Engineer Co-op - Robot Foundation Model Development for ABB Manipulation Pick-and-Place Tasks |
+| **Hyundai Motor Group Innovation Centre SG** | Robotics Fleet Software Engineer Intern - 200+ AMR fleet path planning |
+| **Venti Technologies** | AV Simulation Engineer Intern - Autonomous Prime Mover Simulation and Dynamics|
+| **A\*STAR** | Robotics & AI Research Intern - End-to-End CNN navigation on Pioneer P3-DX |
 
 ---
 
