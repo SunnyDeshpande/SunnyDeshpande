@@ -37,8 +37,8 @@ transfer on a real UR5e arm.
 
 ## Experience
 
-| | |
-|--|--|--|
+| **Company** | Role - Work |
+|--|--|
 | **Berkshire Grey** | Robot Learning Engineer Co-op - Robot Foundation Model Development for ABB Manipulation Pick-and-Place Tasks |
 | **Hyundai Motor Group Innovation Centre SG** | Robotics Fleet Software Engineer Intern - 200+ AMR fleet path planning |
 | **Venti Technologies** | AV Simulation Engineer Intern - Autonomous Prime Mover Simulation and Dynamics|
